@@ -1,0 +1,36 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private input and generated data (including nested folders)
+/backend/knowledge_base/*
+!/backend/knowledge_base/.gitkeep
+/backend/data/*
+!/backend/data/.gitkeep
+/backend/evaluation/*
+!/backend/evaluation/.gitkeep
+!/backend/evaluation/retrieval_cases.example.json
+!/backend/evaluation/answer_cases.example.json
+/backend/qdrant_storage/
+/backend/models/
+*.snapshot
+
+# Build outputs and local tools
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+dist/
+build/
+*.egg-info/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

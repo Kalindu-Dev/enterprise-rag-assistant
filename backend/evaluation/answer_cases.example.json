@@ -1,0 +1,11 @@
+[
+  {
+    "question": "REPLACE with a supported question",
+    "expected_behavior": "answer",
+    "expected_chunk_id": "REPLACE with the actual chunk ID"
+  },
+  {
+    "question": "REPLACE with a question not answered anywhere in your corpus",
+    "expected_behavior": "refuse"
+  }
+]

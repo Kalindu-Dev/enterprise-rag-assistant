@@ -1,0 +1,32 @@
+# Byte-compiled/optimized
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environments & Dependencies
+.venv/
+venv/
+env/
+.env
+
+# Distribution / build
+build/
+dist/
+*.egg-info/
+
+# IDE/System Settings
+.vscode/
+.idea/
+.DS_Store
+
+data/*
+!data/.gitkeep
+
+# Qdrant storage files
+qdrant_storage/
+
+.pytest_cache/
+
+*.snapshot
+
+.venv-prod/

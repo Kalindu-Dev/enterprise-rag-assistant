@@ -1,0 +1,6 @@
+[
+  {
+    "question": "REPLACE with a question supported by your own documents",
+    "expected_chunk_id": "REPLACE with the actual chunk ID"
+  }
+]

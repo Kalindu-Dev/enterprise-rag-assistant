@@ -1,0 +1,15 @@
+openai
+pydantic
+httpx
+python-dotenv
+tqdm
+typing-inspection
+colorama
+qdrant-client
+fastapi
+uvicorn[standard]
+pypdf
+python-docx
+rank-bm25==0.2.2
+sentence-transformers==5.6.0
+pytest
